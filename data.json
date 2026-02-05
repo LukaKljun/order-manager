@@ -1,0 +1,92 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Neon Cyber Headset",
+      "description": "High-fidelity audio with glowing accents.",
+      "price": 199.99,
+      "image_url": "https://placehold.co/400x300/1a1a2e/e94560?text=Headset"
+    },
+    {
+      "id": 2,
+      "name": "Holographic Keyboard",
+      "description": "Projection keyboard with tactile feedback.",
+      "price": 129.5,
+      "image_url": "https://placehold.co/400x300/16213e/0f3460?text=Keyboard"
+    },
+    {
+      "id": 3,
+      "name": "Quantum Mouse",
+      "description": "Zero-latency wireless mouse.",
+      "price": 89,
+      "image_url": "https://placehold.co/400x300/533483/e94560?text=Mouse"
+    },
+    {
+      "id": 4,
+      "name": "ErgoChair 3000",
+      "description": "Levitating ergonomic chair.",
+      "price": 899,
+      "image_url": "https://placehold.co/400x300/0f3460/e94560?text=Chair"
+    },
+    {
+      "id": 5,
+      "name": "Smart Coffee Mug",
+      "description": "Keeps your brew at exact molecular temperature.",
+      "price": 49.99,
+      "image_url": "https://placehold.co/400x300/1a1a2e/ffffff?text=Mug"
+    },
+    {
+      "id": 6,
+      "name": "Drone Delivery Bot",
+      "description": "Personal courier drone.",
+      "price": 450,
+      "image_url": "https://placehold.co/400x300/000000/00ff00?text=Drone"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1770321127737,
+      "customer_name": "janez",
+      "customer_email": "janez@test.si",
+      "total": 539,
+      "items": [
+        {
+          "id": 3,
+          "price": 89,
+          "quantity": 1,
+          "name": "Quantum Mouse"
+        },
+        {
+          "id": 6,
+          "price": 450,
+          "quantity": 1,
+          "name": "Drone Delivery Bot"
+        }
+      ],
+      "created_at": "2026-02-05T19:52:07.737Z",
+      "status": "pending"
+    },
+    {
+      "id": 1770320603070,
+      "customer_name": "lujka",
+      "customer_email": "luka.kljun@gmail.com",
+      "total": 329.49,
+      "items": [
+        {
+          "id": 1,
+          "price": 199.99,
+          "quantity": 1,
+          "name": "Neon Cyber Headset"
+        },
+        {
+          "id": 2,
+          "price": 129.5,
+          "quantity": 1,
+          "name": "Holographic Keyboard"
+        }
+      ],
+      "created_at": "2026-02-05T19:43:23.071Z",
+      "status": "pending"
+    }
+  ]
+}
